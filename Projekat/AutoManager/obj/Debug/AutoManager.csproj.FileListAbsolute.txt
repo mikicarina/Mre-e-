@@ -1,0 +1,16 @@
+C:\Users\nikol\Downloads\MrezeProjekat\MilancetovProjekat\Projekat\Garaza\AutoManager\bin\Debug\AutoManager.exe.config
+C:\Users\nikol\Downloads\MrezeProjekat\MilancetovProjekat\Projekat\Garaza\AutoManager\bin\Debug\AutoManager.exe
+C:\Users\nikol\Downloads\MrezeProjekat\MilancetovProjekat\Projekat\Garaza\AutoManager\bin\Debug\AutoManager.pdb
+C:\Users\nikol\Downloads\MrezeProjekat\MilancetovProjekat\Projekat\Garaza\AutoManager\obj\Debug\AutoManager.csproj.AssemblyReference.cache
+C:\Users\nikol\Downloads\MrezeProjekat\MilancetovProjekat\Projekat\Garaza\AutoManager\obj\Debug\AutoManager.csproj.CoreCompileInputs.cache
+C:\Users\nikol\Downloads\MrezeProjekat\MilancetovProjekat\Projekat\Garaza\AutoManager\obj\Debug\AutoManager.exe
+C:\Users\nikol\Downloads\MrezeProjekat\MilancetovProjekat\Projekat\Garaza\AutoManager\obj\Debug\AutoManager.pdb
+C:\Users\nikol\Downloads\MrezeProjekat\MilancetovProjekat\Projekat\Garaza\AutoManager\obj\Debug\AutoManager.exe.config
+C:\Users\nikol\Downloads\MrezeProjekat\Projekat\AutoManager\obj\Debug\AutoManager.csproj.AssemblyReference.cache
+C:\Users\nikol\Downloads\MrezeProjekat\Projekat\AutoManager\obj\Debug\AutoManager.exe.config
+C:\Users\nikol\Downloads\MrezeProjekat\Projekat\AutoManager\obj\Debug\AutoManager.csproj.CoreCompileInputs.cache
+C:\Users\nikol\Downloads\MrezeProjekat\Projekat\AutoManager\obj\Debug\AutoManager.exe
+C:\Users\nikol\Downloads\MrezeProjekat\Projekat\AutoManager\obj\Debug\AutoManager.pdb
+C:\Users\nikol\Downloads\MrezeProjekat\Projekat\AutoManager\bin\Debug\AutoManager.exe.config
+C:\Users\nikol\Downloads\MrezeProjekat\Projekat\AutoManager\bin\Debug\AutoManager.exe
+C:\Users\nikol\Downloads\MrezeProjekat\Projekat\AutoManager\bin\Debug\AutoManager.pdb

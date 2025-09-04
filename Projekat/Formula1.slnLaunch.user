@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "DirekcijaTrke\\DirekcijaTrke.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Garaza\\Garaza.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "AutoManager\\AutoManager.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
